@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+swarm_state.db
+swarm_state.db-journal
+audit_log.jsonl
