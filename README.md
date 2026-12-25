@@ -3,6 +3,10 @@
 
 A high-performance, security-hardened, vendor-agnostic orchestration framework designed to safely execute **10,000 autonomous AI agents** using an asynchronous worker-pool queue with an SQLite persistent state layer.
 
+
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/331dd3e1-0ef3-4cbc-8f91-f67e7722fe67" />
+
+
 ## Architecture at 10,000 Scale
 - **SQLite Persistent Registry**: 10,000 agents, prompts, steps, memory, and results are kept on disk (`swarm_state.db`) rather than in RAM.
 - **Leaky-Bucket Rate Limiting**: Exponential backoff with jitter prevents LLM rate-limit bans (HTTP 429).
