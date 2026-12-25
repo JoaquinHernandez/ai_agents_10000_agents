@@ -1,6 +1,6 @@
-# ai_agents_10000_agents
-# AI Agent 10K Swarm
 
+# AI Agent 10K Swarm
+# ai_agents_10000_agents
 A high-performance, security-hardened, vendor-agnostic orchestration framework designed to safely execute **10,000 autonomous AI agents** using an asynchronous worker-pool queue with an SQLite persistent state layer.
 
 
